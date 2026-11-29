@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T14:15:23.854Z",
- "ymd": "2026-11-28",
+ "updated": "2026-11-29T14:17:23.361Z",
+ "ymd": "2026-11-29",
  "schedule": {
   "ok": true,
   "source": "group",
-  "count": 190
+  "count": 188
  },
  "lms": {
   "ok": true,
-  "count": 9
+  "count": 8
  }
 }

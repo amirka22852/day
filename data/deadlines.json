@@ -1,16 +1,6 @@
 {
- "updated": "2026-11-28T14:15:23.841Z",
+ "updated": "2026-11-29T14:17:23.356Z",
  "items": [
-  {
-   "id": "lms-2703459",
-   "title": "HW 9 (only Group 4 and Group 10)",
-   "course": "calc",
-   "due": "2026-11-28T23:59",
-   "kind": "assign",
-   "mustPass": true,
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1795899540"
-  },
   {
    "id": "lms-2686214",
    "title": "Homework 11: Groups 1 - 4",
