@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:17:23.356Z",
+ "updated": "2026-11-30T16:58:28.958Z",
  "items": [
   {
    "id": "lms-2686214",
@@ -20,6 +20,16 @@
    "mustPass": true,
    "src": "lms",
    "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796158740"
+  },
+  {
+   "id": "lms-2706894",
+   "title": "Homework 12: Groups 1 - 4",
+   "course": "micro",
+   "due": "2026-12-08T14:40",
+   "kind": "assign",
+   "mustPass": true,
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796730000"
   },
   {
    "id": "lms-2550880",
