@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-01T23:55:42.361Z",
+ "updated": "2026-12-03T05:05:32.754Z",
  "items": [
-  {
-   "id": "lms-2703523",
-   "title": "VBA Home Assigment 2",
-   "course": "ics",
-   "due": "2026-12-02T23:59",
-   "kind": "assign",
-   "mustPass": true,
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796158740"
-  },
   {
    "id": "lms-2707416",
    "title": "HW 10 (only Group 4 and Group 10)",
