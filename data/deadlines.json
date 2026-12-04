@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:05:32.754Z",
+ "updated": "2026-12-04T05:59:06.732Z",
  "items": [
   {
    "id": "lms-2707416",
@@ -10,6 +10,15 @@
    "mustPass": true,
    "src": "lms",
    "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796504340"
+  },
+  {
+   "id": "lms-2708365",
+   "title": "Class work week 11",
+   "course": "py",
+   "due": "2026-12-06T23:59",
+   "kind": "quiz",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796590740"
   },
   {
    "id": "lms-2706894",
