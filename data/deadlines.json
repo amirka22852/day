@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:59:06.732Z",
+ "updated": "2026-12-05T14:24:54.034Z",
  "items": [
   {
    "id": "lms-2707416",
@@ -10,6 +10,16 @@
    "mustPass": true,
    "src": "lms",
    "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796504340"
+  },
+  {
+   "id": "lms-2708969",
+   "title": "Project 4 submission form: What was the effect of government policies on state finances in the XVIII century?",
+   "course": "hist",
+   "due": "2026-12-06T18:00",
+   "kind": "assign",
+   "mustPass": true,
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796569200"
   },
   {
    "id": "lms-2708365",
