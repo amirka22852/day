@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-05T14:24:54.034Z",
+ "updated": "2026-12-06T14:27:35.547Z",
  "items": [
-  {
-   "id": "lms-2707416",
-   "title": "HW 10 (only Group 4 and Group 10)",
-   "course": "calc",
-   "due": "2026-12-05T23:59",
-   "kind": "assign",
-   "mustPass": true,
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796504340"
-  },
   {
    "id": "lms-2708969",
    "title": "Project 4 submission form: What was the effect of government policies on state finances in the XVIII century?",
