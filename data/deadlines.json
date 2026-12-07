@@ -1,28 +1,19 @@
 {
- "updated": "2026-12-06T14:27:35.547Z",
+ "updated": "2026-12-07T17:05:17.256Z",
  "items": [
-  {
-   "id": "lms-2708969",
-   "title": "Project 4 submission form: What was the effect of government policies on state finances in the XVIII century?",
-   "course": "hist",
-   "due": "2026-12-06T18:00",
-   "kind": "assign",
-   "mustPass": true,
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796569200"
-  },
-  {
-   "id": "lms-2708365",
-   "title": "Class work week 11",
-   "course": "py",
-   "due": "2026-12-06T23:59",
-   "kind": "quiz",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796590740"
-  },
   {
    "id": "lms-2706894",
    "title": "Homework 12: Groups 1 - 4",
+   "course": "micro",
+   "due": "2026-12-08T14:40",
+   "kind": "assign",
+   "mustPass": true,
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796730000"
+  },
+  {
+   "id": "lms-2709765",
+   "title": "Homework 12: Groups 1 - 4 (copy)",
    "course": "micro",
    "due": "2026-12-08T14:40",
    "kind": "assign",
@@ -39,6 +30,16 @@
    "mustPass": true,
    "src": "lms",
    "url": "https://edu.hse.ru/mod/assign/view.php?id=2216835"
+  },
+  {
+   "id": "lms-2709766",
+   "title": "Homework 13: Groups 1 - 4",
+   "course": "micro",
+   "due": "2026-12-15T14:40",
+   "kind": "assign",
+   "mustPass": true,
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797334800"
   },
   {
    "id": "lms-2652081",
