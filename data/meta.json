@@ -1,14 +1,13 @@
 {
- "updated": "2026-12-08T16:47:11.122Z",
- "ymd": "2026-12-08",
+ "updated": "2026-12-09T19:00:09.103Z",
+ "ymd": "2026-12-09",
  "schedule": {
-  "ok": false,
-  "source": "cache",
-  "count": 175,
-  "error": "HTTP 400"
+  "ok": true,
+  "source": "group",
+  "count": 178
  },
  "lms": {
   "ok": true,
-  "count": 9
+  "count": 10
  }
 }
