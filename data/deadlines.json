@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-09T19:00:09.092Z",
+ "updated": "2026-12-10T20:59:10.665Z",
  "items": [
-  {
-   "id": "lms-2708365",
-   "title": "Class work week 11",
-   "course": "py",
-   "due": "2026-12-09T23:59",
-   "kind": "quiz",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1796849940"
-  },
   {
    "id": "lms-2550880",
    "title": "Upload form for the certificate",
@@ -19,6 +10,15 @@
    "mustPass": true,
    "src": "lms",
    "url": "https://edu.hse.ru/mod/assign/view.php?id=2216835"
+  },
+  {
+   "id": "lms-2708495",
+   "title": "Final Safe Living Basics Test",
+   "course": "bzh",
+   "due": "2026-12-12T21:00",
+   "kind": "quiz",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797098400"
   },
   {
    "id": "lms-2710910",
