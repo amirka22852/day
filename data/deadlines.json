@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-10T20:59:10.665Z",
+ "updated": "2026-12-11T22:03:08.084Z",
  "items": [
-  {
-   "id": "lms-2550880",
-   "title": "Upload form for the certificate",
-   "course": "bzh",
-   "due": "2026-12-10T23:59",
-   "kind": "assign",
-   "mustPass": true,
-   "src": "lms",
-   "url": "https://edu.hse.ru/mod/assign/view.php?id=2216835"
-  },
   {
    "id": "lms-2708495",
    "title": "Final Safe Living Basics Test",
@@ -94,6 +84,15 @@
    "kind": "quiz",
    "src": "lms",
    "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1798145700"
+  },
+  {
+   "id": "lms-2712780",
+   "title": "Holiday of Анисимова Дина Александровна Anisimova Dina Aleksandrovna [221118]",
+   "course": "other",
+   "due": "2026-12-28T00:00",
+   "kind": "assign",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1798405200"
   }
  ]
 }
