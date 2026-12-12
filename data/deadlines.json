@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-11T22:03:08.084Z",
+ "updated": "2026-12-12T20:50:10.609Z",
  "items": [
-  {
-   "id": "lms-2708495",
-   "title": "Final Safe Living Basics Test",
-   "course": "bzh",
-   "due": "2026-12-12T21:00",
-   "kind": "quiz",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797098400"
-  },
   {
    "id": "lms-2710910",
    "title": "HW 11 (only Group 4 and Group 10)",
@@ -75,6 +66,42 @@
    "kind": "quiz",
    "src": "lms",
    "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797800340"
+  },
+  {
+   "id": "lms-2713092",
+   "title": "HA_4",
+   "course": "py",
+   "due": "2026-12-21T23:59",
+   "kind": "quiz",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797886740"
+  },
+  {
+   "id": "lms-2713101",
+   "title": "HA_5",
+   "course": "py",
+   "due": "2026-12-21T23:59",
+   "kind": "quiz",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797886740"
+  },
+  {
+   "id": "lms-2713196",
+   "title": "HA_6",
+   "course": "py",
+   "due": "2026-12-21T23:59",
+   "kind": "quiz",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797886740"
+  },
+  {
+   "id": "lms-2713198",
+   "title": "HA_7",
+   "course": "py",
+   "due": "2026-12-21T23:59",
+   "kind": "quiz",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797886740"
   },
   {
    "id": "lms-2701583",
