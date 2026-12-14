@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:01:40.182Z",
+ "updated": "2026-12-14T22:48:35.964Z",
  "items": [
   {
    "id": "lms-2709766",
@@ -54,6 +54,25 @@
    "course": "hist",
    "due": "2026-12-20T23:59",
    "kind": "quiz",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797800340"
+  },
+  {
+   "id": "lms-2713868",
+   "title": "Digital Literacy Test 4",
+   "course": "ics",
+   "due": "2026-12-20T23:59",
+   "kind": "quiz",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797800340"
+  },
+  {
+   "id": "lms-2714221",
+   "title": "VBA Home Assigment 4",
+   "course": "ics",
+   "due": "2026-12-20T23:59",
+   "kind": "assign",
+   "mustPass": true,
    "src": "lms",
    "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797800340"
   },
