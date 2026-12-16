@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:18:27.408Z",
+ "updated": "2026-12-16T16:03:20.002Z",
  "items": [
   {
    "id": "lms-2652081",
@@ -9,6 +9,15 @@
    "kind": "quiz",
    "src": "lms",
    "url": "https://edu.hse.ru/mod/quiz/view.php?id=1837247"
+  },
+  {
+   "id": "lms-2715508",
+   "title": "Final Safe Living Basics Test 18-19 December (FOR THOSE WHO MISSED THE TEST)",
+   "course": "bzh",
+   "due": "2026-12-19T21:00",
+   "kind": "quiz",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797703200"
   },
   {
    "id": "lms-2714750",
