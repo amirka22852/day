@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-14T22:48:35.964Z",
+ "updated": "2026-12-16T01:18:27.408Z",
  "items": [
-  {
-   "id": "lms-2709766",
-   "title": "Homework 13: Groups 1 - 4",
-   "course": "micro",
-   "due": "2026-12-15T14:40",
-   "kind": "assign",
-   "mustPass": true,
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797334800"
-  },
-  {
-   "id": "lms-2710332",
-   "title": "VBA Home Assigment 3",
-   "course": "ics",
-   "due": "2026-12-15T23:59",
-   "kind": "assign",
-   "mustPass": true,
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797368340"
-  },
   {
    "id": "lms-2652081",
    "title": "Промежуточный тест по английскому: Reading",
@@ -29,6 +9,16 @@
    "kind": "quiz",
    "src": "lms",
    "url": "https://edu.hse.ru/mod/quiz/view.php?id=1837247"
+  },
+  {
+   "id": "lms-2714750",
+   "title": "HW 12 (only Group 4 and Group 10)",
+   "course": "calc",
+   "due": "2026-12-19T23:59",
+   "kind": "assign",
+   "mustPass": true,
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797713940"
   },
   {
    "id": "lms-2535730",
