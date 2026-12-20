@@ -1,25 +1,6 @@
 {
- "updated": "2026-12-19T10:51:52.964Z",
+ "updated": "2026-12-20T10:55:32.201Z",
  "items": [
-  {
-   "id": "lms-2715508",
-   "title": "Final Safe Living Basics Test 18-19 December (FOR THOSE WHO MISSED THE TEST)",
-   "course": "bzh",
-   "due": "2026-12-19T21:00",
-   "kind": "quiz",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797703200"
-  },
-  {
-   "id": "lms-2714750",
-   "title": "HW 12 (only Group 4 and Group 10)",
-   "course": "calc",
-   "due": "2026-12-19T23:59",
-   "kind": "assign",
-   "mustPass": true,
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797713940"
-  },
   {
    "id": "lms-2535730",
    "title": "Quiz 11",
