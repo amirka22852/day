@@ -1,52 +1,6 @@
 {
- "updated": "2026-12-20T10:55:32.201Z",
+ "updated": "2026-12-21T13:05:13.214Z",
  "items": [
-  {
-   "id": "lms-2535730",
-   "title": "Quiz 11",
-   "course": "hist",
-   "due": "2026-12-20T23:59",
-   "kind": "quiz",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797800340"
-  },
-  {
-   "id": "lms-2535732",
-   "title": "Quiz 12",
-   "course": "hist",
-   "due": "2026-12-20T23:59",
-   "kind": "quiz",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797800340"
-  },
-  {
-   "id": "lms-2535734",
-   "title": "Quiz 13",
-   "course": "hist",
-   "due": "2026-12-20T23:59",
-   "kind": "quiz",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797800340"
-  },
-  {
-   "id": "lms-2713868",
-   "title": "Digital Literacy Test 4",
-   "course": "ics",
-   "due": "2026-12-20T23:59",
-   "kind": "quiz",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797800340"
-  },
-  {
-   "id": "lms-2714221",
-   "title": "VBA Home Assigment 4",
-   "course": "ics",
-   "due": "2026-12-20T23:59",
-   "kind": "assign",
-   "mustPass": true,
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797800340"
-  },
   {
    "id": "lms-2713092",
    "title": "HA_4",
@@ -82,15 +36,6 @@
    "kind": "quiz",
    "src": "lms",
    "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1797886740"
-  },
-  {
-   "id": "lms-2701583",
-   "title": "Test 6 (unevaluated, for self-testing)",
-   "course": "org",
-   "due": "2026-12-24T23:55",
-   "kind": "quiz",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1798145700"
   },
   {
    "id": "lms-2712780",
