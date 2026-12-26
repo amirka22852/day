@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-25T12:20:20.220Z",
+ "updated": "2026-12-26T11:46:33.369Z",
  "items": [
+  {
+   "id": "lms-2721297",
+   "title": "Final_Exam_V2",
+   "course": "py",
+   "due": "2026-12-26T16:00",
+   "kind": "quiz",
+   "src": "lms",
+   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1798290000"
+  },
   {
    "id": "lms-2719938",
    "title": "Holiday of Анисимова Дина Александровна Anisimova Dina Aleksandrovna [221118]",
