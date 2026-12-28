@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-27T11:53:29.366Z",
+ "updated": "2026-12-28T14:25:56.249Z",
  "items": [
-  {
-   "id": "lms-2719938",
-   "title": "Holiday of Анисимова Дина Александровна Anisimova Dina Aleksandrovna [221118]",
-   "course": "other",
-   "due": "2026-12-28T00:00",
-   "kind": "assign",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1798405200"
-  },
-  {
-   "id": "lms-2701584",
-   "title": "Exam 28.12 11.00-12.00",
-   "course": "org",
-   "due": "2026-12-28T12:00",
-   "kind": "quiz",
-   "src": "lms",
-   "url": "https://edu.hse.ru/calendar/view.php?view=day&time=1798448400"
-  },
   {
    "id": "lms-2718758",
    "title": "HW 13 (only Group 4 and Group 10)",
